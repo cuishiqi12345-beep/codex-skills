@@ -1,6 +1,0 @@
-interface:
-  display_name: "Seedance 2.0/2.5 短剧提示词"
-  short_description: "为崔导的AI短剧提供指定模型提示词与制作检查，保持人物造型、清晰画质及交付要求"
-  default_prompt: "使用 $seedance-production-prompter，按当前项目设定完成本次短剧任务，保留身份、服装、发色、画质及交付约束。"
-policy:
-  allow_implicit_invocation: false
